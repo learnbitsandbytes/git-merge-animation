@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/source-code/git-merge/media/videos/main/1920p60/partial_movie_files/BezierSplineExample/2321555282_1432596116_1750801714.mp4'
